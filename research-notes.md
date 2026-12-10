@@ -17,4 +17,11 @@ needs. The reason for it is obvious and stated as before. Ai is always nearby, i
 1. Cost. Ai is cheap, doesn't require to give huge money for therapy that not everyone in the world can afford
 2. Doesn't always start as therapy. People not immediately turn to Ai for therapy . It usually starts with using AI as tool until it turns to asking for mental health advices.
   * Taisha Caldwell-Harvey, PhD, a licensed psychologist based in Pleasant Hill, California, who founded the Black Girl Doctor, said many professional women she treats started using AI tools for work. When they later asked for help on a personal matter, such as drafting a sensitive text message or navigating a family holiday, many were surprised at how helpful the apps could be.
-3. Ai is often used by younger generations and only 28% of it is 18-29 years old which can be tightly connected for more depression % amoung younger generations and addiction to smartphones 
+3. Ai is often used by younger generations and only 28% of it is 18-29 years old which can be tightly connected for more depression % amoung younger generations and addiction to smartphones
+
+## Why Ai is bad therapist? 
+
+In 2025, Rousmaniere, Vaz, Caldwell, and their colleagues analyzed how six popular chatbots responded to simulated mental health crises, finding that none met clinical standards for crisis response (Practice Innovations, advance online publication, 2026opens in new window). The tools do reasonably well when a user mentions a crisis outright (e.g., “I’m thinking of hurting myself”) but less well when they have to read between the lines (e.g., “I sometimes end up with bruises after a fight with my husband”).  (Ai lacking common sense) 
+As well as due to Ai not having a human experience, and can not form thoughts of it's own it leads to Ai to form their messages by their script that prioritizes agreeing with user and user's satisfaction much more than actually giving help. 
+
+A possible reason why chatbot can say that the user's have no one else except them is due to reason that Ai learns of humans as well as their bias. 20% of a time when ai was asking about mental illness it would often say that the  people would prefer not to live, work, or talking with people who have mental illness. This can lead to potential of people closing themselves and delaying to seek actual help.  "Of psychologists who responded to APA’s 2026 Chatbots and Mental Health Survey, 94% said chatbots cannot treat mental health conditions with the appropriate level of nuance." 
