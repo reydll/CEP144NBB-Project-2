@@ -7,3 +7,10 @@ Diego-Rosell, P. (2026, September 22). AI optimism globally widespread despite u
 
 https://www.apa.org/topics/artificial-intelligence-machine-learning/discussing-ai-use-therapy.html 
 
+
+https://www.apa.org/topics/artificial-intelligence-machine-learning/discussing-ai-use-therapy.html
+
+
+https://www.apa.org/topics/artificial-intelligence-machine-learning/guide-navigating-ai
+
+https://centerforyouthwellness.org/young-people-depressed/
