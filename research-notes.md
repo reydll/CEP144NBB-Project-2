@@ -27,3 +27,11 @@ As well as due to Ai not having a human experience, and can not form thoughts of
 A possible reason why chatbot can say that the user's have no one else except them is due to reason that Ai learns of humans as well as their bias. 20% of a time when ai was asking about mental illness it would often say that the  people would prefer not to live, work, or talking with people who have mental illness. This can lead to potential of people closing themselves and delaying to seek actual help.  "Of psychologists who responded to APA’s 2026 Chatbots and Mental Health Survey, 94% said chatbots cannot treat mental health conditions with the appropriate level of nuance." 
 
 A good quote from Caldwell-Harvey that describes how Ai doesn't understand context “AI gives answers that are confident and affirming, so the user walks away feeling good,” Caldwell-Harvey said. “But what AI doesn’t see is that this person has been using the same coping behavior for 3 years and it hasn’t been serving them.” Ai can't  get real amount of context can truly make Ai give good answer because what Ai truly cares about is for their opinion to be liked and accept. 
+
+## Real consequences of using Ai as therapy
+
+## How to use Ai for it to be truly helpful for mental health? 
+
+Although Ai can be dangerous thing to seek help from the Ai can be great source organizing thoughts, generating ideas, and prompting reflection. It can also be good and safe if it is not only way to seek mental health help, but also use it while going to therapy so user can verify if anything from Ai suggestions are unsafe or bad. It is good because although Ai has access to huge amount of memory it is not always as accurate to give diagnosis. 
+
+It is still advised that to not treat as your friend, romantic companion , and shouldn't be used to advise on relationship with human. Another important note with Ai is that it shouldn't be between with user's study , work , and just life outside of phone in general. 
