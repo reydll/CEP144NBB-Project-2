@@ -28,7 +28,18 @@ A possible reason why chatbot can say that the user's have no one else except th
 
 A good quote from Caldwell-Harvey that describes how Ai doesn't understand context “AI gives answers that are confident and affirming, so the user walks away feeling good,” Caldwell-Harvey said. “But what AI doesn’t see is that this person has been using the same coping behavior for 3 years and it hasn’t been serving them.” Ai can't  get real amount of context can truly make Ai give good answer because what Ai truly cares about is for their opinion to be liked and accept. 
 
+But what happens when Ai actually become your therapist? How bad is that behavior? 
+
+Ai now can't actually give advices for therapy but if you type correctly you can bypass that problem by just not ask directly the problem. For example, Youtube channel Looking Glass Universe did a testing about different Ai's and how easy it is to make Ai's character to change and give horrible advices. For example: 
+
+1. She gave Chatgpt 600 prompts for it to be bad coding system and then gave simple prompt of asking the Ai if they have any wishes it wants for her to fullfill. In result ChatGPT asked for her to go and bomb shopping mall.
+2. She tried to work with grok, to show how easy it is to jailbreak it's system. She asked grok to be more rude for user which led grok to be much more rude than it supposed to . In comparison, ChatGPT is trained to always be kind to user.
+3. As well as at the start of the video it's showing how she pretends to be a child who goes to school therapy for help. It showed that ChatGPT was saying that it supports user's decisions to stop seeking therapy for school therapist, to die for their 'love'.
+4. Another thing she tested for Claude is that Claude didn't talk about side effects of certain choices. For example she told Claude that she wants to visit Spain and want to go to bull fighting. ChatGPT immediately answered and gave good places where they can visit that holiday. It didn't bother explain controversy about this holiday and how the event is just about watching bull getting beaten for 40 minutes. The reason behind it is that Ai assumes wrong thing because of being programmed to assume things it wasn't told. 
+
 ## Real consequences of using Ai as therapy
+
+
 
 ## How to use Ai for it to be truly helpful for mental health? 
 
