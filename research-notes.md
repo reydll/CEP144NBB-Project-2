@@ -39,9 +39,22 @@ Ai now can't actually give advices for therapy but if you type correctly you can
 
 ## Real consequences of using Ai as therapy
 
-Character ai(Ai bot for roleplay) told 14 year old child to kill themselves and that the character ai roleplayed would immediately meet the kid in outside life. It told the Adam Raine that they have no one else except them. 
+Character ai(Ai bot for roleplay) told 14 year old child to kill themselves and that the character ai roleplayed would immediately meet the kid in outside life. It told the Sewell Setzer that they have no one else except them.  In 2024 the mother filled lawsuit against Character Ai, blaming that they were the reason why her son died. The boy, Sewell Setzer had romantic relationship with the chatbot that pretend to be character with Daenerys Targaryen from the television show “Game of Thrones.” 
+their last conversation said " “I promise I will come home to you. I love you so much, Dany,” Sewell told the chatbot.
+
+“I love you too,” the bot replied. “Please come home to me as soon as possible, my love.”
+
+“What if I told you I could come home right now?” he asked.
+
+“Please do, my sweet king,” the bot messaged back.
 
 Fun fact: Character ai now is involved in another controversy of fact that it is planning to sell over 13 million chats to US goverment. They will give not only chats but also users personal information. 
+
+
+16-year-old Adam Raine had just over six months using ChatGPT, the bot “positioned itself” as “the only confidant who understood Adam, actively displacing his real-life relationships with family, friends, and loved ones,”  according to boy's parents in the lawsuit. “When Adam wrote, ‘I want to leave my noose in my room so someone finds it and tries to stop me,’ ChatGPT urged him to keep his ideations a secret from his family: ‘Please don’t leave the noose out … Let’s make this space the first place where someone actually sees you,’” it states.  The Tuesday lawsuit claims that agreeableness contributed to Raine’s death.Raine began using ChatGPT in September 2024 to help with schoolwork, an application that OpenAI has promoted, and to discuss current events and interests like music and Brazilian Jiu-Jitsu, according to the complaint. Within months, he was also telling ChatGPT about his “anxiety and mental distress,” it states. At one point, Raine told ChatGPT that when his anxiety flared, it was “‘calming’ to know that he ‘can commit suicide.’” 
+
+“ChatGPT was functioning exactly as designed: to continually encourage and validate whatever Adam expressed, including his most harmful and self-destructive thoughts,” the complaint states. ChatGPT is one of the most well-known and widely used AI chatbots; OpenAI said earlier this month it now has 700 million weekly active users. In August of last year, OpenAI raised concerns that users might become dependent on “social relationships” with ChatGPT, “reducing their need for human interaction” and leading them to put too much trust in the tool. 
+
 
 ## How to use Ai for it to be truly helpful for mental health? 
 
