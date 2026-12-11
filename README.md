@@ -10,6 +10,9 @@ So is really safe as everyone say?
 Youtube link :
 
 
+Presentation link: 
+
+https://canva.link/vkxy2s3a0eft0w3 
 
 Project name: 
 Is Ai really better than humans? 
