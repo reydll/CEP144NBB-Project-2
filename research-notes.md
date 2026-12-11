@@ -39,7 +39,7 @@ Ai now can't actually give advices for therapy but if you type correctly you can
 
 ## Real consequences of using Ai as therapy
 
-Character ai(Ai bot for roleplay) told 14 year old child to kill themselves and that the character ai roleplayed would immediately meet the kid in outside life. It told the [Insert name] that they have no one else except them. 
+Character ai(Ai bot for roleplay) told 14 year old child to kill themselves and that the character ai roleplayed would immediately meet the kid in outside life. It told the Adam Raine that they have no one else except them. 
 
 Fun fact: Character ai now is involved in another controversy of fact that it is planning to sell over 13 million chats to US goverment. They will give not only chats but also users personal information. 
 
