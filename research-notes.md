@@ -12,7 +12,7 @@ needs. The reason for it is obvious and stated as before. Ai is always nearby, i
 
 “What’s critical is that therapists cannot just adopt an anti-AI stance,” said Tony Rousmaniere, PsyD, president of the Sentio MFT program, who studies how people are turning to general use chatbots around mental health. “We need to start asking about this the same way we ask about other coping behaviors and be prepared to help people navigate both the risks and opportunities of generative AI.”
 
-## Why using chatbots as therapy is much better. (It's not) 
+## Why using chatbots as therapy is bad. 
 
 1. Cost. Ai is cheap, doesn't require to give huge money for therapy that not everyone in the world can afford
 2. Doesn't always start as therapy. People not immediately turn to Ai for therapy . It usually starts with using AI as tool until it turns to asking for mental health advices.
