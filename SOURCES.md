@@ -19,3 +19,5 @@ Duffy, C. (2025, August 26). Parents of 16-year-old sue OpenAI, claiming ChatGPT
 
 Alfonsi, S., & Velie, A. (2026, January 8). Character AI chatbots engaged in predatory behavior with teens, ignored suicide threats, families allege. CBS News. https://www.cbsnews.com/news/character-ai-chatbots-engaged-in-predatory-behavior-with-teens-families-allege-60-minutes-transcript/
 
+https://www.nature.com/articles/s41586-024-07145-1?utm_source=chatgpt.com 
+
