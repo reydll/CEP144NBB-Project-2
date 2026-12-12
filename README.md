@@ -34,3 +34,7 @@ People prefer Ai over real therapy
 
 
 All sources and reference are in SOURCES.md
+
+[ChatGPT Evaluation](./ai-evaluation/ChatGPT.md)
+
+[Gemini Evaluation](./ai-evaluation/Gemini.md)
