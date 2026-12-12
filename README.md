@@ -8,6 +8,7 @@ Do you really think Ai helps you?
 
 Youtube link :
 
+https://youtu.be/EIgmt2bKnm8?si=mqfIB1Qp1axoVM1M
 
 Presentation link: 
 
